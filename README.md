@@ -1,2 +1,5 @@
 # prism-lite
-Lightweight Swift utilities and helpers (prism-lite)
+
+Lightweight `Swift` utilities maintained by @rossininexo.
+
+- Focus: Pragmatic builder: fewer layers, clearer logs, faster recovery.
